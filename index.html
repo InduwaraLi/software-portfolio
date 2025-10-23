@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio website for software engineer Alex Morgan, showcasing experience, projects, and contact details."
+    />
+    <title>Alex Morgan — Software Engineer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container nav-container">
+        <a class="brand" href="#hero" aria-label="Alex Morgan home">
+          Alex Morgan
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          data-nav-toggle
+        >
+          <span class="nav-toggle__icon" aria-hidden="true"></span>
+          <span class="nav-toggle__label">Menu</span>
+        </button>
+        <nav id="primary-navigation" class="site-nav" data-site-nav aria-label="Primary">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="nav-backdrop" data-nav-backdrop hidden></div>
+
+    <main id="main">
+      <section id="hero" class="section hero">
+        <div class="container hero-grid">
+          <div class="hero-content" data-animate>
+            <p class="eyebrow">Software Engineer</p>
+            <h1 class="hero-title">Hi, I'm Alex Morgan.</h1>
+            <p class="hero-subtitle">
+              I craft resilient, human-centered digital products with a focus on delightful user experiences and measurable impact.
+            </p>
+            <div class="hero-actions">
+              <a class="button button--primary" href="#projects">View Projects</a>
+              <a class="button button--ghost" href="#contact">Let's Connect</a>
+            </div>
+            <ul class="hero-highlights" role="list">
+              <li>
+                <span class="hero-highlights__label">Location</span>
+                <span class="hero-highlights__value">San Francisco, CA</span>
+              </li>
+              <li>
+                <span class="hero-highlights__label">Experience</span>
+                <span class="hero-highlights__value">7+ years in SaaS &amp; platforms</span>
+              </li>
+              <li>
+                <span class="hero-highlights__label">Availability</span>
+                <span class="hero-highlights__value">Open to new opportunities</span>
+              </li>
+            </ul>
+          </div>
+          <div class="hero-visual" data-animate>
+            <div class="hero-visual__inner">
+              <div class="hero-visual__glow"></div>
+              <div class="hero-visual__card">
+                <span class="hero-visual__badge">Clean code advocate</span>
+                <p>
+                  Building inclusive, performant web experiences with modern JavaScript, scalable architecture, and thoughtful design systems.
+                </p>
+                <ul role="list">
+                  <li>TypeScript &amp; React</li>
+                  <li>Node.js &amp; scalable APIs</li>
+                  <li>Design systems</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section" aria-labelledby="about-title">
+        <div class="container stack" data-animate>
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Building products that solve meaningful problems</h2>
+          <p>
+            I'm a software engineer driven by curiosity, craft, and the impact technology can have when built with empathy. Over the past few years I've led cross-functional teams, shipped mission-critical features, and scaled platforms serving millions of users.
+          </p>
+          <p>
+            I thrive at the intersection of product, design, and engineering—translating complex requirements into elegant, resilient solutions. From greenfield builds to legacy modernisation, I bring a systems mindset, collaborative energy, and relentless attention to detail.
+          </p>
+          <dl class="about-meta">
+            <div>
+              <dt>Specialties</dt>
+              <dd>Full-stack JavaScript, cloud architecture, developer experience</dd>
+            </div>
+            <div>
+              <dt>Values</dt>
+              <dd>Accessibility, craftsmanship, psychological safety, continuous learning</dd>
+            </div>
+            <div>
+              <dt>Currently</dt>
+              <dd>Leading platform engineering at a Series B startup</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="skills" class="section section--alt" aria-labelledby="skills-title">
+        <div class="container stack" data-animate>
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">Expertise & technologies</h2>
+          <p>
+            A curated toolkit cultivated through hands-on product development, mentorship, and continuous experimentation across the stack.
+          </p>
+          <div class="skills-grid">
+            <article class="skill-card">
+              <h3>Front-end</h3>
+              <ul>
+                <li>React, Next.js, Remix</li>
+                <li>TypeScript, GraphQL</li>
+                <li>Design systems, accessibility</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>Back-end</h3>
+              <ul>
+                <li>Node.js, Express, FastAPI</li>
+                <li>REST &amp; GraphQL APIs</li>
+                <li>PostgreSQL, MongoDB</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>DevOps &amp; Cloud</h3>
+              <ul>
+                <li>AWS, GCP, serverless</li>
+                <li>CI/CD automation</li>
+                <li>Observability &amp; SRE</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>Collaboration</h3>
+              <ul>
+                <li>Technical leadership</li>
+                <li>Product discovery</li>
+                <li>Mentorship & coaching</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="container stack" data-animate>
+          <p class="eyebrow">Featured work</p>
+          <h2 id="projects-title">Selected projects</h2>
+          <p>
+            A snapshot of recent engagements that highlight the breadth of my experience, from developer platforms to customer-facing products.
+          </p>
+          <div class="projects-grid">
+            <article class="project-card" data-animate>
+              <div class="project-card__meta">
+                <span class="project-card__badge">Platform</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3>Launchpad Developer Portal</h3>
+              <p>
+                Architected and delivered a self-service developer portal with personalized onboarding, dynamic documentation, and observability dashboards that reduced integration time by 48%.
+              </p>
+              <ul class="project-card__stack" role="list">
+                <li>Next.js</li>
+                <li>Contentlayer</li>
+                <li>Edge Functions</li>
+              </ul>
+              <div class="project-card__actions">
+                <a class="button button--ghost" href="https://github.com" target="_blank" rel="noreferrer noopener">View repository</a>
+                <a class="project-card__link" href="#contact">Collaborate</a>
+              </div>
+            </article>
+            <article class="project-card" data-animate>
+              <div class="project-card__meta">
+                <span class="project-card__badge">Product</span>
+                <span class="project-card__year">2023</span>
+              </div>
+              <h3>Nova Commerce Platform</h3>
+              <p>
+                Led a cross-functional squad to rebuild an e-commerce platform with real-time personalization, resulting in a 22% increase in conversion and 35% boost in retention.
+              </p>
+              <ul class="project-card__stack" role="list">
+                <li>React</li>
+                <li>GraphQL</li>
+                <li>Node.js</li>
+              </ul>
+              <div class="project-card__actions">
+                <a class="button button--ghost" href="https://dribbble.com" target="_blank" rel="noreferrer noopener">Design preview</a>
+                <a class="project-card__link" href="#contact">Request a demo</a>
+              </div>
+            </article>
+            <article class="project-card" data-animate>
+              <div class="project-card__meta">
+                <span class="project-card__badge">Open Source</span>
+                <span class="project-card__year">2022</span>
+              </div>
+              <h3>Pulse Observability Kit</h3>
+              <p>
+                Created an open-source observability toolkit with opinionated defaults for metrics, logging, and tracing that powers developer insights across multiple teams.
+              </p>
+              <ul class="project-card__stack" role="list">
+                <li>TypeScript</li>
+                <li>Vitest</li>
+                <li>Grafana</li>
+              </ul>
+              <div class="project-card__actions">
+                <a class="button button--ghost" href="https://npmjs.com" target="_blank" rel="noreferrer noopener">npm package</a>
+                <a class="project-card__link" href="https://github.com" target="_blank" rel="noreferrer noopener">Source</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--accent" aria-labelledby="contact-title">
+        <div class="container contact-grid">
+          <div class="contact-intro" data-animate>
+            <p class="eyebrow">Let's collaborate</p>
+            <h2 id="contact-title">Tell me about your next chapter</h2>
+            <p>
+              I'd love to learn more about your product vision, challenges, or team. Reach out directly or use the form and I'll follow up within two business days.
+            </p>
+            <ul class="contact-links" role="list">
+              <li>
+                <a href="mailto:hello@alexmorgan.dev">hello@alexmorgan.dev</a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+              </li>
+              <li>
+                <a href="https://github.com" target="_blank" rel="noreferrer noopener">GitHub</a>
+              </li>
+              <li>
+                <a href="https://twitter.com" target="_blank" rel="noreferrer noopener">X (Twitter)</a>
+              </li>
+            </ul>
+          </div>
+          <div class="contact-form-wrapper" data-animate>
+            <form class="contact-form" data-contact-form>
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+              </div>
+              <div class="form-field">
+                <label for="company">Company or organization</label>
+                <input id="company" name="company" type="text" autocomplete="organization" />
+              </div>
+              <div class="form-field">
+                <label for="message">Project details</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button class="button button--primary" type="submit">Send message</button>
+              <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; <span data-year></span> Alex Morgan. Crafted with care and curiosity.</p>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="mailto:hello@alexmorgan.dev">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
